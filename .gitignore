@@ -1,0 +1,7 @@
+/target/
+**/*.rs.bk
+.DS_Store
+captures/
+*.log
+.venv/
+manuf.txt

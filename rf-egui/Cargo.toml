@@ -1,0 +1,13 @@
+[package]
+name = "rf-egui"
+version = "0.1.0"
+edition = "2021"
+description = "Native egui/eframe desktop app for the Flipper ESP32-S2 Marauder + CSI body-radar tooling."
+
+[dependencies]
+eframe = "0.29"
+egui = "0.29"
+rf-core = { path = "../rf-core" }
+crossbeam-channel = "0.5"
+anyhow = "1"
+chrono = "0.4"

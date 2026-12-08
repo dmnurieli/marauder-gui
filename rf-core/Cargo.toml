@@ -1,0 +1,13 @@
+[package]
+name = "rf-core"
+version = "0.1.0"
+edition = "2021"
+description = "Shared core for Marauder/CSI RF tooling: serial auto-detect, Marauder console parsing, CSI_DATA parsing, clean UI-facing API."
+
+[dependencies]
+serialport = "4.5"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+anyhow = "1"

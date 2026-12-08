@@ -1,0 +1,16 @@
+[package]
+name = "rf-bridge"
+version = "0.1.0"
+edition = "2021"
+description = "WebSocket bridge: the Marauder console on a LAN, for the iPhone app (and anything else)."
+
+[dependencies]
+rf-core = { path = "../rf-core" }
+axum = { version = "0.7", features = ["ws"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync", "time", "signal"] }
+serde_json = "1"
+anyhow = "1"
+
+[[bin]]
+name = "rf-bridge"
+path = "src/main.rs"
